@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="仮の画像：人形劇">
+  <rect width="600" height="450" rx="24" fill="#CFE6DC"/>
+  <rect x="80" y="300" width="440" height="110" rx="14" fill="#2F7466"/>
+  <circle cx="220" cy="210" r="60" fill="#F6C9A0" stroke="#4A3426" stroke-width="5"/>
+  <circle cx="200" cy="200" r="7" fill="#4A3426"/><circle cx="240" cy="200" r="7" fill="#4A3426"/>
+  <path d="M200 232 Q220 248 240 232" stroke="#4A3426" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M170 160 Q220 110 270 160" fill="#B4561C"/>
+  <rect x="190" y="268" width="60" height="40" fill="#F2C14E" stroke="#4A3426" stroke-width="5"/>
+  <circle cx="390" cy="215" r="55" fill="#FFFFFF" stroke="#4A3426" stroke-width="5"/>
+  <path d="M350 170 L340 125 L372 160 M430 170 L440 125 L408 160" fill="#FFFFFF" stroke="#4A3426" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="372" cy="210" r="7" fill="#4A3426"/><circle cx="408" cy="210" r="7" fill="#4A3426"/>
+  <ellipse cx="390" cy="235" rx="9" ry="6" fill="#B4561C"/>
+  <rect x="360" y="268" width="60" height="40" fill="#F6C9A0" stroke="#4A3426" stroke-width="5"/>
+  <text x="300" y="430" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP','Yu Gothic',sans-serif" font-size="20" fill="#FFFFFF">仮の画像（人形劇）</text>
+</svg>

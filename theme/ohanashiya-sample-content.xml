@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>おはなし屋</title>
+	<link>https://example.com</link>
+	<description>江別中央小学校 地域ボランティア</description>
+	<language>ja</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
+	<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[admin]]></wp:author_login><wp:author_email><![CDATA[admin@example.com]]></wp:author_email><wp:author_display_name><![CDATA[おはなし屋]]></wp:author_display_name></wp:author>
+	<wp:category><wp:term_id>2</wp:term_id><wp:category_nicename><![CDATA[katsudo]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[活動記録]]></wp:cat_name></wp:category>
+	<wp:category><wp:term_id>3</wp:term_id><wp:category_nicename><![CDATA[oshirase]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[お知らせ]]></wp:cat_name></wp:category>
+	<item>
+		<title><![CDATA[50周年記念「おはなし屋大イベント」を開催しました]]></title>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>10月14日（水）、全校児童に向けた大イベントを開催しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>学年閉鎖・学級閉鎖が出ていたため、インフルエンザの感染拡大を防ぐ対策として、学年を分けた2公演で上演しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>今年は学校一斉公開にあわせた公演だったため、地域の皆さまにもご覧いただけました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>公演のあと、宮沢賢治の絵本を図書室で借りて読んでいた子もいたと先生方から伺い、メンバー一同とても喜んでいます。ご協力・応援してくださった皆さま、ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※写真は後日掲載します。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_date><![CDATA[2026-10-25 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-10-25 10:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[activity-101]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="katsudo"><![CDATA[活動記録]]></category>
+	</item>
+	<item>
+		<title><![CDATA[【お知らせ】10/14（水）開校50周年記念 特別公演]]></title>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>江別中央小学校の開校50周年を記念して、特別公演「おはなし屋大イベント」を開催します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>日時：10月14日（水）10:30〜</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>演目：『だんだんのみ』『注文の多い料理店』の二本立て</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>観覧自由・事前申し込み不要です。メンバー一同、鋭意稽古中です。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_date><![CDATA[2026-10-11 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-10-11 10:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[activity-102]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="oshirase"><![CDATA[お知らせ]]></category>
+	</item>
+	<item>
+		<title><![CDATA[6年生に向けたイベントを行いました]]></title>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>6年生に向けて、『蜘蛛の糸』とオリジナルのペープサート劇『江別のシンデレラ』の二本立てを上演しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>『江別のシンデレラ』は、その年に流行した言葉や曲をたっぷり盛り込んだ渾身の作品です。たくさん笑ってくれた6年生のみんなと先生方、素敵なお手紙もありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>1年生のころから朝の読み聞かせで見守ってきたみんなの成長に、胸が熱くなりました。卒業おめでとう！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※写真は後日掲載します。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2026-02-19 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-02-19 10:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[activity-103]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="katsudo"><![CDATA[活動記録]]></category>
+	</item>
+	<item>
+		<title><![CDATA[江別蔦屋書店で出張読み聞かせ（2回目）]]></title>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>10月18日（土）、江別蔦屋書店さんで読み聞かせを行いました。あいにくのお天気でしたが、たくさんの子どもたちが来てくれました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>今回はピアノの生演奏と効果音をふんだんに取り入れた演出でお届けしました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>5月に続いて2回目の機会をいただいた江別蔦屋書店さん、ご来場の皆さま、ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※写真は後日掲載します。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date><![CDATA[2025-10-18 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-10-18 10:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[activity-104]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="katsudo"><![CDATA[活動記録]]></category>
+	</item>
+	<item>
+		<title><![CDATA[全校児童450名に向けた大イベントを開催しました]]></title>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>10月8日（火）、年に一度の大イベントを開催しました。全校児童約450名を対象に、今年はプロジェクターの映像を背景に使った演出に挑戦しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>演目：人形劇『ロバのシルベスターとまほうの小石』、ペープサート『ばけものつかい』</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>終演後には「アンコール！」の声もいただき、大成功で終えることができました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※写真は後日掲載します。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>105</wp:post_id>
+		<wp:post_date><![CDATA[2025-10-12 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-10-12 10:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[activity-105]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="katsudo"><![CDATA[活動記録]]></category>
+	</item>
+	<item>
+		<title><![CDATA[「1年生をむかえる会」を行いました]]></title>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>5月14日（水）、1年生をむかえる会を行いました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>楽しいクイズに大型絵本、紙芝居で、終始大盛り上がりでした。これからも、おはなし屋が子どもたちの思い出の1ページになりますように。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※写真は後日掲載します。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>106</wp:post_id>
+		<wp:post_date><![CDATA[2025-05-21 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-05-21 12:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[activity-106]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="katsudo"><![CDATA[活動記録]]></category>
+	</item>
+	<item>
+		<title><![CDATA[江別蔦屋書店で読み聞かせを行いました]]></title>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>5月4日（日）、江別蔦屋書店で読み聞かせイベントを行いました。3公演で延べ75名の方に来ていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>効果音と電子ピアノにあわせて、大型絵本4冊（『うみキリン』『しりとりのだいすきなおうさま』『もりの100かいだてのいえ』『おまえうまそうだな』）を読みました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※写真は後日掲載します。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>107</wp:post_id>
+		<wp:post_date><![CDATA[2025-05-21 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-05-21 10:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[activity-107]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="katsudo"><![CDATA[活動記録]]></category>
+	</item>
+	<item>
+		<title><![CDATA[「6年生の卒業を祝う会」を開催しました]]></title>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>もうすぐ卒業する6年生と担任の先生に向けて、卒業を祝う会を開催しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>学校に新しく入ったプロジェクターを初めて使い、『蜘蛛の糸』は光と音の演出で、『江別のシンデレラ』はその年の流行語をたくさん盛り込んで上演しました。6年生の皆さん、卒業おめでとう！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※写真は後日掲載します。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>108</wp:post_id>
+		<wp:post_date><![CDATA[2025-02-17 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-02-17 10:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[activity-108]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="katsudo"><![CDATA[活動記録]]></category>
+	</item>
+	<item>
+		<title><![CDATA[メンバー募集]]></title>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<content:encoded><![CDATA[<!-- wp:pattern {"slug":"ohanashiya/join"} /-->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>201</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-11 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-11 00:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[join]]></wp:post_name>
+		<wp:status><![CDATA[draft]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta><wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key><wp:meta_value><![CDATA[page-wide]]></wp:meta_value></wp:postmeta>
+	</item>
+</channel>
+</rss>

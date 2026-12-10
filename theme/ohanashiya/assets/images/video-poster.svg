@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="ダイジェスト動画の表紙（仮）">
+  <rect width="1280" height="720" fill="#4A3426"/>
+  <g fill="#F2C14E" opacity="0.9">
+    <circle cx="180" cy="140" r="6"/><circle cx="1050" cy="120" r="8"/><circle cx="1150" cy="560" r="6"/><circle cx="120" cy="600" r="8"/><circle cx="620" cy="90" r="5"/>
+  </g>
+  <circle cx="640" cy="330" r="110" fill="#B4561C"/>
+  <path d="M605 270 L705 330 L605 390 Z" fill="#FFF9EF"/>
+  <text x="640" y="520" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP','Yu Gothic',sans-serif" font-size="46" font-weight="bold" fill="#FFF9EF">おはなし屋 活動ダイジェスト</text>
+  <text x="640" y="580" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP','Yu Gothic',sans-serif" font-size="28" fill="#F6C9A0">動画を選んで差し替えてください</text>
+</svg>
