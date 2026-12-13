@@ -4,41 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>おはなし屋 サイト制作｜デザインカンプ5案</title>
+<title>おはなし屋 ホームページ デザイン確認ページ</title>
+<link rel="icon" href="comps/img/logo-circle.png">
 <style>
-body{margin:0;font-family:"Hiragino Sans","Noto Sans JP",sans-serif;background:#FFF9EF;color:#4A3426;line-height:1.8}
-main{max-width:960px;margin:0 auto;padding:48px 20px}
-h1{font-size:28px;margin:0 0 8px}p{margin:0 0 24px;color:#6B5446}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{display:flex;flex-direction:column;gap:6px;padding:20px;background:#fff;border-radius:16px;text-decoration:none;color:inherit;box-shadow:0 4px 0 rgba(74,52,38,.1)}
-.card:hover{transform:translateY(-2px)}.card strong{font-size:18px}.card span{font-size:14px;color:#6B5446}
-.tag{align-self:flex-start;background:#B4561C;color:#fff!important;font-weight:700;padding:0 10px;border-radius:999px}
-h2{font-size:20px;margin:40px 0 8px}ul{margin:0;padding-left:20px}a{color:#B4561C}
+body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;background:#FAF7F2;color:#3A2E26;line-height:1.85}
+a{color:#B4561C}
+.top{background:#3A2E26;color:#FFF9EF;padding:28px 20px 36px;text-align:center}
+.top img{height:72px;width:auto;display:block;margin:0 auto 12px}
+.top h1{margin:0;font-size:26px;letter-spacing:.05em}
+.top p{margin:8px 0 0;color:#E4D6C6;font-size:15px}
+main{max-width:1080px;margin:0 auto;padding:36px 20px 64px}
+.how{background:#fff;border-radius:18px;padding:22px 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;box-shadow:0 3px 0 rgba(58,46,38,.08)}
+.how div{display:flex;gap:12px;align-items:flex-start}
+.how b{flex:0 0 34px;height:34px;border-radius:50%;background:#B4561C;color:#fff;display:flex;align-items:center;justify-content:center}
+.how p{margin:0;font-size:14px}.how strong{display:block;font-size:16px}
+.note{margin:16px 0 0;font-size:13px;color:#7A685B;text-align:center}
+h2{font-size:21px;margin:44px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 0 rgba(58,46,38,.08);display:flex;flex-direction:column}
+.card img{display:block;width:100%;aspect-ratio:1280/820;object-fit:cover;object-position:top;border-bottom:1px solid #EEE}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tag{align-self:flex-start;background:#3A2E26;color:#fff;font-size:12px;font-weight:700;padding:1px 12px;border-radius:999px}
+.card h3{margin:2px 0 0;font-size:20px}.card p{margin:0;font-size:14px;color:#6B5A4D}
+.btns{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:12px}
+.btn{display:block;text-align:center;padding:11px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
+.btn.main{background:#B4561C;color:#fff}.btn.sub{border:2px solid #E3CDB8;color:#3A2E26}
+.ref{display:flex;flex-wrap:wrap;gap:10px;font-size:14px}.ref a{background:#fff;border-radius:999px;padding:6px 16px;text-decoration:none;color:#3A2E26;border:1px solid #E3CDB8}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid #E3CDB8;font-size:12px;color:#8F7D70}
+@media (max-width:760px){.how,.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<header class="top">
+<img src="comps/img/logo-wordmark.png" alt="おはなしや ohanashiya">
+<h1>ホームページ デザイン確認ページ</h1>
+<p>地域ボランティア 中央小おはなし屋 ／ デザイン案 A・C・E（2026年12月13日版）</p>
+</header>
 <main>
-<h1>おはなし屋 サイト制作：デザインカンプ</h1>
-<p>江別中央小学校の地域ボランティア団体「おはなし屋」の公式サイト案です。候補はA・C・Eの3案です（2026年12月13日、実際の写真と資料の内容を反映）。B・Dは参考として残しています。</p>
-<div class="grid">
-<a class="card" href="comps/a-main.html"><span class="tag">候補 A</span><strong>絵本のぬくもり</strong><span>クリーム地にオレンジとこげ茶、丸ゴシック。やさしく親しみやすい（今のテーマの方向）</span></a>
-<a class="card" href="comps/a-activity.html"><span class="tag">追加ページ</span><strong>活動記録（一覧・記事）</strong><span>A案の見た目の活動記録（一覧と記事）。年度・種類で絞り込み</span></a>
-<a class="card" href="comps/c-chalk.html"><span class="tag">候補 C</span><strong>黒板とクレヨン</strong><span>黒板の緑に手書き文字。学校の活動らしさ</span></a>
-<a class="card" href="comps/c-activity.html"><span class="tag">追加ページ</span><strong>活動記録（一覧・記事）</strong><span>C案の見た目の活動記録（一覧と記事）。年度・種類で絞り込み</span></a>
-<a class="card" href="comps/e-natural.html"><span class="tag">候補 E</span><strong>落ち着いたナチュラル</strong><span>白とセージ、明朝、余白多め。大人向けで上品</span></a>
-<a class="card" href="comps/e-activity.html"><span class="tag">追加ページ</span><strong>活動記録（一覧・記事）</strong><span>E案の見た目の活動記録（一覧と記事）。年度・種類で絞り込み</span></a>
+<div class="how">
+<div><b>1</b><p><strong>案を選んで開く</strong>下の3つの案から、気になるものを開いてください。</p></div>
+<div><b>2</b><p><strong>触ってみる</strong>メニューやボタンを押して、ページを行き来してみてください。</p></div>
+<div><b>3</b><p><strong>感想を送る</strong>気づいたことを、案の名前と場所を添えて制作担当までお知らせください。</p></div>
 </div>
-<h2>参考案</h2>
+<p class="note">パソコン（またはタブレットを横向き）でご覧ください。スマートフォン用の画面は、案が決まってから作ります。<br>まだ作っていないページのリンクを押すと「デザイン確定後に作ります」と表示されます。写真は仮のものです。</p>
+
+<h2>デザイン案</h2>
 <div class="grid">
-<a class="card" href="comps/b-theater.html"><span class="tag">B</span><strong>開幕！劇場</strong><span>紺地に赤い幕と金。公演の迫力を前に出す</span></a>
-<a class="card" href="comps/d-pop.html"><span class="tag">D</span><strong>ポップなペープサート</strong><span>黄・青・ピンクと太い黒線。笑いと勢い</span></a>
+<div class="card"><img src="comps/img/thumb-a.jpg" alt="A案 絵本のぬくもり のトップページ"><div class="body"><span class="tag">A案</span><h3>絵本のぬくもり</h3><p>クリーム色にオレンジとこげ茶。丸みのある文字で、やさしく親しみやすい印象です。</p><div class="btns"><a class="btn main" href="comps/a-main.html">トップページを見る</a><a class="btn sub" href="comps/a-activity.html">活動記録ページを見る</a></div></div></div>
+<div class="card"><img src="comps/img/thumb-c.jpg" alt="C案 黒板とクレヨン のトップページ"><div class="body"><span class="tag">C案</span><h3>黒板とクレヨン</h3><p>黒板の緑にチョークの文字。学校の活動らしい、にぎやかな印象です。</p><div class="btns"><a class="btn main" href="comps/c-chalk.html">トップページを見る</a><a class="btn sub" href="comps/c-activity.html">活動記録ページを見る</a></div></div></div>
+<div class="card"><img src="comps/img/thumb-e.jpg" alt="E案 落ち着いたナチュラル のトップページ"><div class="body"><span class="tag">E案</span><h3>落ち着いたナチュラル</h3><p>白と深い緑、明朝体の見出し。余白を広くとった、上品で落ち着いた印象です。</p><div class="btns"><a class="btn main" href="comps/e-natural.html">トップページを見る</a><a class="btn sub" href="comps/e-activity.html">活動記録ページを見る</a></div></div></div>
 </div>
-<h2>WordPressテーマ</h2>
-<ul>
-<li>theme/ohanashiya フォルダ：A案の方向で作ったブロックテーマ（zip にして WordPress にアップロード）</li>
-<li>theme/ohanashiya-sample-content.xml：サンプル記事（WordPress のインポート用）</li>
-<li>theme/導入手順.md：導入と公開前チェックリスト</li>
-</ul>
+
+<h2>参考（候補から外れた案）</h2>
+<div class="ref"><a href="comps/b-theater.html">B 開幕！劇場</a><a href="comps/d-pop.html">D ポップなペープサート</a></div>
+
+<footer>このページは確認用です。検索には表示されない設定にしていますが、アドレスを知っている人は見られます。会の外への共有はお控えください。<br>制作者向け：WordPress テーマとサンプル記事は theme/ フォルダにあります。</footer>
 </main>
 </body>
 </html>

@@ -15,6 +15,8 @@ a{color:#B4561C}a:hover{color:#4A3426}
 <style>[data-picture-slot]{outline:2px dashed rgba(0,0,0,.25);outline-offset:-8px;opacity:.85}.comp-bar{position:sticky;top:0;z-index:99;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:8px 16px;background:#111;color:#fff;font:13px/1.4 sans-serif}.comp-bar a{color:#fff}img{max-width:100%}</style>
 </head>
 <body>
+<div id="comp-toast" style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#222;color:#fff;font:14px/1.6 sans-serif;padding:12px 22px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .2s;z-index:100">このページはデザイン確定後に作ります</div>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href');if(h==='#'){e.preventDefault();var t=document.getElementById('comp-toast');t.style.opacity=1;clearTimeout(window._ct);window._ct=setTimeout(function(){t.style.opacity=0},2200);}});</script>
 <div class="comp-bar"><span>デザインカンプ A「活動記録（一覧・記事）」（候補案・写真は仮）</span><a href="../index.html">← 一覧へ</a></div>
 <div style="background: #FFF9EF; color: #4A3426; font-family: 'Zen Maru Gothic', sans-serif; line-height: 1.85; letter-spacing: 0.03em">
 <div style="background: #111; color: #fff; font: 13px/1.4 sans-serif; padding: 10px 5%; letter-spacing: .05em">① 活動記録の一覧ページ（/katsudo/）</div>
