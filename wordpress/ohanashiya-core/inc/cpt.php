@@ -66,8 +66,9 @@ add_action( 'init', function () {
 }, 20 );
 
 /** 活動記録は書きやすい簡易エディター（クラシック）で編集する。 */
+// 活動記録とお知らせは、メンバーが迷わないよう「タイトル＋本文」のシンプルな編集画面にする。
 add_filter( 'use_block_editor_for_post_type', function ( $use, $post_type ) {
-	return 'katsudo' === $post_type ? false : $use;
+	return in_array( $post_type, array( 'katsudo', 'post' ), true ) ? false : $use;
 }, 10, 2 );
 
 /** 一覧ページ：年度・種類で絞り込み、活動日の新しい順に並べる。 */

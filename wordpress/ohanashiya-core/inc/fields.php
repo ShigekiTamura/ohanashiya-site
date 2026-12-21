@@ -11,7 +11,10 @@ add_action( 'add_meta_boxes_katsudo', function () {
 
 /** タイトル入力欄の案内文。 */
 add_filter( 'enter_title_here', function ( $text, $post ) {
-	return 'katsudo' === $post->post_type ? '活動の名前（例：1年生を迎える会）' : $text;
+	if ( 'katsudo' === $post->post_type ) {
+		return '活動の名前（例：1年生を迎える会）';
+	}
+	return 'post' === $post->post_type ? 'お知らせのタイトル（例：2月8日に卒業を祝う会で公演します）' : $text;
 }, 10, 2 );
 
 /** 本文欄の上に案内を出す。 */
@@ -195,7 +198,7 @@ add_action( 'pre_get_posts', function ( $q ) {
 /** 活動記録の簡易エディターのボタンを最小限に。 */
 add_filter( 'tiny_mce_before_init', function ( $init, $editor_id ) {
 	$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
-	if ( $screen && 'katsudo' === $screen->post_type ) {
+	if ( $screen && in_array( $screen->post_type, array( 'katsudo', 'post' ), true ) ) {
 		$init['toolbar1'] = 'bold,bullist,link,unlink,undo,redo';
 		$init['toolbar2'] = '';
 	}

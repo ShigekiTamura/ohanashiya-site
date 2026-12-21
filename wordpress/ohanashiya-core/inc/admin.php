@@ -205,3 +205,15 @@ function oh_render_home() {
 	</div>
 	<?php
 }
+
+/** メンバーのお知らせ編集画面には、カテゴリー・タグなど使わない欄を出さない。 */
+add_action( 'add_meta_boxes_post', function () {
+	if ( oh_is_tech_admin() ) {
+		return;
+	}
+	foreach ( array( 'categorydiv', 'tagsdiv-post_tag', 'postexcerpt', 'trackbacksdiv', 'postcustom', 'commentstatusdiv', 'commentsdiv', 'slugdiv', 'authordiv', 'formatdiv' ) as $box ) {
+		remove_meta_box( $box, 'post', 'normal' );
+		remove_meta_box( $box, 'post', 'side' );
+		remove_meta_box( $box, 'post', 'advanced' );
+	}
+}, 99 );
