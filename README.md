@@ -4,6 +4,10 @@
 
 - `index.html` … デザインカンプ5案の一覧（GitHub Pages で表示）
 - `comps/` … 各カンプ（写真・動画は仮の枠）
-- `theme/ohanashiya/` … WordPress ブロックテーマ（フォルダごと zip にしてアップロード）
-- `theme/ohanashiya-sample-content.xml` … サンプル記事（WordPress インポート用）
-- `theme/導入手順.md` … 導入手順と公開前チェックリスト
+- `wordpress/ohanashiya-b/` … 本番テーマ（B案「開幕！劇場」、クラシックテーマ）。フォルダごと zip にしてアップロード
+- `wordpress/ohanashiya-core/` … 機能プラグイン（活動記録・サイトの設定・専用管理画面・ログイン画面・初期データ）
+- `wordpress/導入手順.md` … サーバー契約から公開前チェックまで
+- `wordpress/管理画面の使い方.md` … メンバー向けの使い方
+- `wordpress/screenshots/` … 管理画面とログイン画面の画面写真
+
+（以前の試作ブロックテーマ `theme/` は削除しました。履歴には残っています。）

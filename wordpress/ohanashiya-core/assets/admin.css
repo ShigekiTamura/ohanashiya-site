@@ -1,0 +1,91 @@
+/* おはなし屋 管理画面（B案「開幕！劇場」の配色） */
+:root{--oh-n0:#120E22;--oh-n1:#1C1730;--oh-n2:#2A1F45;--oh-n3:#3B2E5C;--oh-red:#9E1B32;--oh-red2:#7A1426;--oh-gold:#E8B64C;--oh-cream:#FFF4E0;--oh-lav:#D9CFE8}
+#adminmenuback,#adminmenuwrap,#adminmenu{background:var(--oh-n1)}
+#adminmenu a{color:#E9E3F2}
+#adminmenu div.wp-menu-image:before{color:var(--oh-lav)}
+#adminmenu li.menu-top:hover,#adminmenu li.opensub>a.menu-top,#adminmenu li>a.menu-top:focus{background:var(--oh-n3);color:#fff}
+#adminmenu li.wp-has-current-submenu a.wp-has-current-submenu,#adminmenu li.current a.menu-top,#adminmenu .wp-menu-arrow,#adminmenu .wp-menu-arrow div{background:var(--oh-gold);color:var(--oh-n1)}
+#adminmenu li.wp-has-current-submenu div.wp-menu-image:before,#adminmenu li.current div.wp-menu-image:before{color:var(--oh-n1)}
+#adminmenu .wp-submenu,#adminmenu .wp-has-current-submenu .wp-submenu,#adminmenu .wp-has-current-submenu.opensub .wp-submenu{background:var(--oh-n0)}
+#adminmenu .wp-submenu a{color:var(--oh-lav)}
+#adminmenu .wp-submenu a:hover,#adminmenu .wp-submenu li.current a{color:var(--oh-gold)}
+#wpadminbar{background:var(--oh-n0);box-shadow:0 3px 0 var(--oh-red)}
+#collapse-button{color:var(--oh-lav)}
+.wp-core-ui .button-primary{background:var(--oh-red);border-color:var(--oh-red2);box-shadow:0 2px 0 var(--oh-red2)}
+.wp-core-ui .button-primary:hover,.wp-core-ui .button-primary:focus{background:#B3223B;border-color:var(--oh-red2)}
+.wp-core-ui .button-hero{font-size:16px;padding:10px 24px;min-height:48px}
+a{color:#7A1426}
+/* 共通パーツ */
+.oh-wrap{max-width:1100px}
+.oh-page-title{font-size:26px;font-weight:700;margin:12px 0 18px}
+.oh-card{background:#fff;border:1px solid #E4DCEC;border-radius:10px;padding:22px 26px;margin:0 0 20px;box-shadow:0 2px 0 rgba(28,23,48,.05)}
+.oh-card__title{font-size:17px;margin:0 0 12px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.oh-card__title small{font-weight:400;color:#6B5E7E;font-size:13px}
+.oh-help{background:#FFF4E0;border-left:4px solid var(--oh-gold);padding:10px 14px;margin:10px 0 0;font-size:14px}
+.oh-warn{background:#FDECEE;border-left:4px solid var(--oh-red);padding:8px 12px;margin:10px 0 0}
+/* ホーム */
+.oh-stage{position:relative;overflow:hidden;margin:16px 0 22px;padding:36px 12% 32px;border-radius:12px;text-align:center;color:var(--oh-cream);background:radial-gradient(ellipse at 50% 0,var(--oh-n3) 0%,var(--oh-n2) 50%,var(--oh-n1) 100%);box-shadow:inset 0 6px 0 var(--oh-gold)}
+.oh-stage__curtain{position:absolute;top:0;bottom:0;width:9%;background:repeating-linear-gradient(90deg,var(--oh-red) 0 14px,var(--oh-red2) 14px 22px)}
+.oh-stage__curtain--l{left:0;border-radius:0 0 60% 0}.oh-stage__curtain--r{right:0;border-radius:0 0 0 60%}
+.oh-stage__eyebrow{color:var(--oh-gold);letter-spacing:.6em;margin:0 0 6px;font-size:13px}
+.oh-stage__title{color:var(--oh-cream);font-size:26px;line-height:1.4;margin:0}
+.oh-stage__lead{color:var(--oh-lav);margin:8px 0 0;font-size:15px}
+.oh-actions-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:22px}
+.oh-action{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border-radius:10px;background:#fff;border:1px solid #E4DCEC;text-decoration:none;color:var(--oh-n1);transition:transform .15s,box-shadow .15s}
+.oh-action:hover,.oh-action:focus{transform:translateY(-2px);box-shadow:0 6px 16px rgba(28,23,48,.12);color:var(--oh-n1)}
+.oh-action .dashicons{font-size:30px;width:30px;height:30px;color:var(--oh-red)}
+.oh-action strong{font-size:18px}.oh-action span:last-child{font-size:13px;color:#6B5E7E}
+.oh-action--main{background:var(--oh-red);border-color:var(--oh-red2);color:#fff;box-shadow:0 4px 0 var(--oh-red2)}
+.oh-action--main:hover,.oh-action--main:focus{color:#fff;background:#B3223B}
+.oh-action--main .dashicons,.oh-action--main span:last-child{color:#FFE3B0}
+.oh-home-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:900px){.oh-home-cols{grid-template-columns:1fr}.oh-stage{padding:28px 14%}}
+.oh-list{margin:0 0 10px;padding:0;list-style:none}
+.oh-list li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dotted #DDD3E6;font-size:14px}
+.oh-list__meta{color:#6B5E7E;font-size:12px;white-space:nowrap}
+.oh-ticket{display:flex;filter:drop-shadow(0 4px 8px rgba(0,0,0,.15))}
+.oh-ticket__stub{background:var(--oh-red);color:var(--oh-cream);writing-mode:vertical-rl;padding:10px 8px;border-radius:6px 0 0 6px;border-right:2px dashed #fff;letter-spacing:.15em;font-size:13px}
+.oh-ticket__body{flex:1;background:var(--oh-cream);padding:12px 16px;border-radius:0 6px 6px 0;display:flex;flex-direction:column;gap:2px}
+.oh-ticket__body strong{font-size:17px}
+.oh-steps{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.oh-steps li{position:relative;padding:14px 14px 14px 56px;background:#FAF7FC;border-radius:8px;counter-increment:s;display:flex;flex-direction:column;gap:4px;font-size:13px;color:#4B4060}
+.oh-steps li:before{content:counter(s);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--oh-gold);color:var(--oh-n1);font-weight:700;display:flex;align-items:center;justify-content:center}
+.oh-steps strong{font-size:15px;color:var(--oh-n1)}
+@media (max-width:900px){.oh-steps{grid-template-columns:1fr}}
+.oh-seed{border:2px dashed var(--oh-gold)}
+/* 設定画面 */
+.oh-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.oh-tab{padding:9px 16px;border-radius:999px;background:#fff;border:1px solid #E4DCEC;text-decoration:none;color:var(--oh-n1);font-weight:600}
+.oh-tab.is-active{background:var(--oh-n1);color:var(--oh-gold);border-color:var(--oh-n1)}
+.oh-intro{margin:0 0 18px;padding:10px 14px;background:#FAF7FC;border-radius:6px;color:#4B4060}
+.oh-field{margin:0 0 20px}
+.oh-field>label,.oh-label{display:block;font-weight:700;margin:0 0 6px;font-size:14px}
+.oh-field input[type=text],.oh-field input[type=url],.oh-field input[type=date],.oh-field textarea{width:100%;max-width:640px;font-size:15px;padding:8px 10px;border-radius:6px}
+.oh-req{background:var(--oh-red);color:#fff;font-size:11px;padding:1px 6px;border-radius:3px;margin-left:4px;font-weight:400}
+.oh-radios{display:flex;flex-wrap:wrap;gap:8px}
+.oh-radio,.oh-check{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid #DDD3E6;border-radius:999px;background:#fff;cursor:pointer;font-size:14px}
+.oh-radio:has(input:checked),.oh-check:has(input:checked){border-color:var(--oh-red);background:#FDF0F2}
+.oh-video-url{margin-top:8px}
+.oh-rows{border:1px solid #E4DCEC;border-radius:8px;padding:12px 16px}
+.oh-rows legend{font-weight:700;padding:0 6px}
+.oh-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;padding:10px 0;border-bottom:1px dotted #E4DCEC}
+.oh-row__no{width:24px;height:24px;border-radius:50%;background:var(--oh-n1);color:var(--oh-gold);display:flex;align-items:center;justify-content:center;font-size:12px;margin-bottom:8px}
+.oh-row__f{display:flex;flex-direction:column;gap:2px;flex:1 1 160px;font-size:12px;color:#6B5E7E}
+.oh-row__f--wide{flex:2 1 320px}
+.oh-row__f input,.oh-row__f textarea{width:100%;font-size:14px}
+.oh-row__check{margin-bottom:4px}
+.oh-media{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.oh-media__preview img{max-width:240px;height:auto;border-radius:6px;display:block}
+.oh-media__empty,.oh-media__file{color:#6B5E7E;font-size:13px;padding:10px 14px;background:#FAF7FC;border-radius:6px}
+.oh-actions{margin:24px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+/* 活動記録の入力 */
+.oh-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.oh-fields .oh-field:nth-child(n+5){grid-column:1/-1}
+@media (max-width:782px){.oh-fields{grid-template-columns:1fr}}
+.oh-gallery__list{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px;padding:0;list-style:none}
+.oh-gallery__list li{position:relative}
+.oh-gallery__list img{width:110px;height:110px;object-fit:cover;border-radius:6px;display:block}
+.oh-gallery__remove{position:absolute;top:-8px;right:-8px;width:26px;height:26px;border-radius:50%;border:0;background:var(--oh-red);color:#fff;cursor:pointer;font-size:15px;line-height:1}
+.post-type-katsudo #postdivrich{margin-top:10px}
+/* スマホで書きやすく */
+@media (max-width:782px){.oh-action strong{font-size:17px}.oh-card{padding:18px}.oh-stage__title{font-size:20px}}

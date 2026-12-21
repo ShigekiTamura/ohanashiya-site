@@ -1,0 +1,15 @@
+/* おはなし屋 ログイン画面 */
+body.login{background:radial-gradient(ellipse at 50% 0,#3B2E5C 0%,#2A1F45 45%,#1C1730 100%);min-height:100vh;position:relative;overflow-x:hidden}
+body.login:before,body.login:after{content:"";position:fixed;top:0;bottom:0;width:12vw;max-width:150px;background:repeating-linear-gradient(90deg,#9E1B32 0 18px,#7A1426 18px 28px);z-index:0}
+body.login:before{left:0;border-radius:0 0 70% 0}body.login:after{right:0;border-radius:0 0 0 70%}
+#login{position:relative;z-index:1;padding-top:6vh}
+.login h1 a{background-size:contain;background-position:center;width:260px;height:88px;margin-bottom:18px}
+.login form{background:#FFF4E0;border:0;border-radius:10px;box-shadow:0 0 0 4px #1C1730,0 0 0 6px #E8B64C,0 18px 40px rgba(0,0,0,.45)}
+.login label{color:#1C1730;font-weight:600}
+.login form .input{border-radius:6px;font-size:18px}
+.wp-core-ui .button-primary{background:#E8B64C;border-color:#A97F25;color:#1C1730;font-weight:700;box-shadow:0 3px 0 #A97F25;text-shadow:none}
+.wp-core-ui .button-primary:hover,.wp-core-ui .button-primary:focus{background:#F0C463;border-color:#A97F25;color:#1C1730}
+.login .message.oh-login-msg{border-left-color:#E8B64C;background:rgba(255,244,224,.95);color:#1C1730;border-radius:6px}
+.login #nav a,.login #backtoblog a{color:#D9CFE8}
+.login #nav a:hover,.login #backtoblog a:hover{color:#E8B64C}
+.login .privacy-policy-page-link a{color:#D9CFE8}
