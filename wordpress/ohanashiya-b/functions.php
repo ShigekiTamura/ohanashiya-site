@@ -22,9 +22,9 @@ add_action( 'after_setup_theme', function () {
 } );
 
 add_action( 'wp_enqueue_scripts', function () {
-	wp_enqueue_style( 'ohb-fonts', get_theme_file_uri( 'assets/css/fonts.css' ), array(), OHB_VERSION );
-	wp_enqueue_style( 'ohb-main', get_theme_file_uri( 'assets/css/main.css' ), array( 'ohb-fonts' ), OHB_VERSION );
-	wp_enqueue_script( 'ohb-main', get_theme_file_uri( 'assets/js/main.js' ), array(), OHB_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
+	wp_enqueue_style( 'ohb-fonts', get_theme_file_uri( 'assets/css/fonts.css' ), array(), (string) filemtime( get_theme_file_path( 'assets/css/fonts.css' ) ) );
+	wp_enqueue_style( 'ohb-main', get_theme_file_uri( 'assets/css/main.css' ), array( 'ohb-fonts' ), (string) filemtime( get_theme_file_path( 'assets/css/main.css' ) ) );
+	wp_enqueue_script( 'ohb-main', get_theme_file_uri( 'assets/js/main.js' ), array(), (string) filemtime( get_theme_file_path( 'assets/js/main.js' ) ), array( 'in_footer' => true, 'strategy' => 'defer' ) );
 	// 使わない標準スタイルは読み込まない（表示を速く）
 	wp_dequeue_style( 'wp-block-library-theme' );
 	wp_dequeue_style( 'classic-theme-styles' );
