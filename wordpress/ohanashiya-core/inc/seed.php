@@ -85,6 +85,7 @@ function oh_run_seed() {
 
 	// 写真と動画
 	$img = array(
+		'main'       => oh_seed_media( 'stage-main.jpg', '大型ペープサートの舞台', 'おはなし屋の大型ペープサート公演の舞台' ),
 		'moon'       => oh_seed_media( 'stage-moon.jpg', 'ペープサートの舞台（月夜のお城）', '卒業を祝う会のペープサート公演。月夜のお城の背景' ),
 		'restaurant' => oh_seed_media( 'stage-restaurant.jpg', '人形劇『注文の多い料理店』', '人形劇『注文の多い料理店』の舞台' ),
 		'paper'      => oh_seed_media( 'stage-paper.jpg', '大イベント2026のペープサート', '大イベント2026のペープサートの場面' ),
@@ -163,7 +164,7 @@ function oh_run_seed() {
 	// 設定に写真と動画を登録
 	$s = get_option( 'ohanashiya_settings', array() );
 	$s = is_array( $s ) ? $s : array();
-	$s['hero_image']   = $img['moon'];
+	$s['hero_image']   = $img['main'];
 	$s['join_image']   = $img['ichinen2'];
 	$s['video_id']     = $video;
 	$s['video_poster'] = $poster;

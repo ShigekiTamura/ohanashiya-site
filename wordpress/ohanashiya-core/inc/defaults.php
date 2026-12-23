@@ -15,7 +15,7 @@ function oh_default_settings() {
 
 		// トップ
 		'hero_eyebrow' => '2003年から続く、江別中央小学校の地域ボランティア',
-		'hero_title'   => "まもなく、\n開演です。",
+		'hero_title'   => "まもなく\n公演",
 		'hero_lead'    => "朝の読み聞かせと、手づくりの人形劇・大型ペープサート。\n子どもたちのための小さな劇場を、地域のみんなでつくっています。",
 		'hero_image'   => 0,
 		'pillars'      => array(
