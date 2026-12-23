@@ -9,7 +9,7 @@
 <?php wp_body_open(); ?>
 <a class="skip-link" href="#main">本文へ移動</a>
 <?php if ( is_front_page() ) : ?>
-<div class="curtain-intro" aria-hidden="true"><div class="curtain-intro__l"></div><div class="curtain-intro__r"></div><p class="curtain-intro__title">まもなく開演</p></div>
+<div class="curtain-intro" aria-hidden="true"><div class="curtain-intro__l"></div><div class="curtain-intro__r"></div><p class="curtain-intro__title"><span>まもなく<br>開演</span></p></div>
 <?php endif; ?>
 <div class="util">
 	<div class="wrap">
